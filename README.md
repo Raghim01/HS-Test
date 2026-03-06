@@ -25,6 +25,8 @@ function canReachC(a: number, b: number, c: number): boolean {
 
 After consulting with the Claude AI, about a solution that will simulate the tree like structure shown on the screen attached to the task, it comes up with the fact that a better way will be to implement a solution that will use recursion.
 
+# Additioanl Test values
+
 Also AI helped me with some more test cases for the problem:
 
 ```
@@ -37,5 +39,3 @@ NO:
 6, 10, 999
 4, 9, 100
 ```
-
-# Additioanl Test values
