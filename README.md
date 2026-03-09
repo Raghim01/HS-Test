@@ -1,3 +1,14 @@
+# How to run
+Install packages:
+```bash
+npm install
+```
+Run the sript itself:
+```bash
+npm run start
+```
+Provide the values for: **a**, **b**, **c**, pressing **Enter** after each value entered. 
+
 # HS-Test Problem
 
 In the process of completing the given task, AI was used to suggest what approaches can be used in order to simulate the tree-like solution of the problem.
@@ -23,7 +34,7 @@ function canReachC(a: number, b: number, c: number): boolean {
 }
 ```
 
-After consulting with the Claude AI about a solution that will simulate the tree-like structure shown on the screen attached to the task, it came up with the fact that a better way will be to implement a solution that will use recursion.
+After consulting with the Claude AI about a solution that will simulate the tree-like structure, shown on the screen attached to the task, it came up with the fact that a better way will be to implement a solution that will use recursion.
 
 # Additional Test values
 
